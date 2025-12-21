@@ -1,7 +1,8 @@
+import 'package:fawran/features/fawran_new_alias/data/lists.dart';
+import 'package:fawran/features/fawran_new_alias/data/models.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:fawran/features/fawran_landing/data/lists.dart';
-import 'package:fawran/features/fawran_landing/data/models.dart';
+
 
 // State notifier for managing beneficiary list
 class BeneficiaryListNotifier extends StateNotifier<List<Beneficiary>> {

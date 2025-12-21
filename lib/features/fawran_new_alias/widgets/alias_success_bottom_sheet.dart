@@ -1,6 +1,6 @@
-import 'package:fawran/features/fawran_landing/pages/manage_aliases_page.dart';
+import 'package:fawran/features/fawran_new_alias/data/models.dart';
+import 'package:fawran/features/fawran_new_alias/pages/manage_aliases_page.dart';
 import 'package:flutter/material.dart';
-import 'package:fawran/features/fawran_landing/data/models.dart';
 import 'package:fawran/core/utils/colors.dart';
 
 class AliasSuccessBottomSheet extends StatelessWidget {

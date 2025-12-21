@@ -1,18 +1,17 @@
-import 'package:fawran/features/fawran_landing/data/lists.dart';
-import 'package:fawran/features/fawran_landing/widgets/alias_accounts_section.dart';
-import 'package:fawran/features/fawran_landing/widgets/alias_cards.dart';
-import 'package:fawran/features/fawran_landing/widgets/alias_info_banner.dart';
-import 'package:fawran/features/fawran_landing/widgets/favourite_section.dart';
-import 'package:fawran/features/fawran_landing/widgets/recent_transaction_tile.dart';
-import 'package:fawran/features/fawran_landing/widgets/request_section.dart';
-import 'package:fawran/features/fawran_landing/widgets/section_header.dart';
-import 'package:fawran/features/fawran_landing/widgets/transfer_money_card.dart';
+
+import 'package:fawran/features/fawran_new_alias/controllers/providers.dart';
+import 'package:fawran/features/fawran_new_alias/data/lists.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/alias_info_banner.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/beneficiary_tile.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/favourite_section.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/recent_transaction_tile.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/request_section.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/section_header.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/transfer_money_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:fawran/features/fawran_landing/controllers/providers.dart';
 
 import 'package:fawran/core/utils/colors.dart';
-import 'package:fawran/features/fawran_landing/widgets/beneficiary_tile.dart';
 
 class FawranLandingPage extends ConsumerWidget {
   const FawranLandingPage({super.key});

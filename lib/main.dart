@@ -1,4 +1,4 @@
-import 'package:fawran/features/fawran_landing/pages/fawran_landing_page.dart';
+import 'package:fawran/features/fawran_new_alias/pages/fawran_landing_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

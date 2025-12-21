@@ -1,7 +1,8 @@
+import 'package:fawran/features/fawran_new_alias/data/lists.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/request_card.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/request_tabs.dart';
 import 'package:flutter/material.dart';
-import 'package:fawran/features/fawran_landing/data/lists.dart';
-import 'package:fawran/features/fawran_landing/widgets/request_tabs.dart';
-import 'package:fawran/features/fawran_landing/widgets/request_card.dart';
+
 
 class RequestSection extends StatefulWidget {
   const RequestSection({super.key});

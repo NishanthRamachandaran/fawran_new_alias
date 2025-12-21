@@ -1,7 +1,7 @@
+import 'package:fawran/features/fawran_new_alias/data/lists.dart';
 import 'package:flutter/material.dart';
 import 'package:fawran/core/utils/colors.dart';
-import 'package:fawran/features/fawran_landing/data/lists.dart';
-import 'package:fawran/features/fawran_landing/widgets/favourite_avatar_tile.dart';
+  
 
 class Favourites extends StatelessWidget {
   const Favourites({super.key});

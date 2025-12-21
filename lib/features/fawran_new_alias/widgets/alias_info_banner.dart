@@ -1,4 +1,4 @@
-import 'package:fawran/features/fawran_landing/pages/alias_details_page.dart';
+import 'package:fawran/features/fawran_new_alias/pages/alias_details_page.dart';
 import 'package:flutter/material.dart';
 import 'package:fawran/core/utils/colors.dart';
 import 'package:flutter_svg/flutter_svg.dart';

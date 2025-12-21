@@ -1,8 +1,9 @@
-import 'package:fawran/features/fawran_landing/pages/alias_confirmation_page.dart';
-import 'package:fawran/features/fawran_landing/widgets/alias_type_bottom_sheet.dart';
+
+import 'package:fawran/features/fawran_new_alias/pages/alias_confirmation_page.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/alias_type_bottom_sheet.dart';
 import 'package:flutter/material.dart';
-import 'package:fawran/features/fawran_landing/data/models.dart';
-import 'package:fawran/features/fawran_landing/widgets/account_bottom_sheet.dart';
+import 'package:fawran/features/fawran_new_alias/data/models.dart';
+import 'package:fawran/features/fawran_new_alias/widgets/account_bottom_sheet.dart';
 import 'package:fawran/core/utils/colors.dart';
 
 class AliasDetailsPage extends StatefulWidget {

@@ -1,4 +1,4 @@
-import 'package:fawran/features/fawran_landing/data/models.dart';
+import 'package:fawran/features/fawran_new_alias/data/models.dart';
 final List<AccountModel> accounts = [
   AccountModel(
     id: 'a1',
